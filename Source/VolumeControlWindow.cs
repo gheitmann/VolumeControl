@@ -82,6 +82,8 @@ namespace VolumeControl
             float volume = CurrentVolume;
             bool muted = device != null && device.Muted;
 
+            GUIPropertyManager.SetProperty("#VolumeControl.Level", ((int)Math.Round(volume * 100)).ToString());
+            GUIPropertyManager.SetProperty("#VolumeControl.Muted", muted ? "true" : "false");
             volumeLabel.Label = muted ? "Muted" : ((int)Math.Round(volume * 100)) + " %";
             barLabel.Label = BuildBar(volume);
             statusLabel.Label = "LEFT/RIGHT: 2 %   UP/DOWN: 10 %   OK: mute   BACK: exit";
