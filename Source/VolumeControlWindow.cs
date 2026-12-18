@@ -32,6 +32,16 @@ namespace VolumeControl
             return Load(GUIGraphicsContext.Skin + @"\VolumeControl.xml");
         }
 
+        /// <summary>
+        /// The window shows labels only and has no focusable control. Report the
+        /// volume label as focused so GUIWindowManager does not hand MOVE_UP to
+        /// the topbar overlay, which would swallow all keys after the first one.
+        /// </summary>
+        public override int GetFocusControlId()
+        {
+            return 5;
+        }
+
         protected override void OnPageLoad()
         {
             base.OnPageLoad();
