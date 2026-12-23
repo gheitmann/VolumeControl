@@ -1,0 +1,399 @@
+{
+  "name": "VolumeControl",
+  "id": "f4b8d6e1-3a2c-4f79-8b5e-0d1c9a7e4f52",
+  "version": [
+    1,
+    0,
+    3,
+    0
+  ],
+  "author": "Backdrop project",
+  "homepage": "https://github.com/gheitmann/VolumeControl",
+  "forum_page": "https://github.com/gheitmann/VolumeControl",
+  "description": "Default",
+  "release_date": "2026-12-23T00:00:00",
+  "files": [
+    {
+      "local": "dist/VolumeControl.dll",
+      "dest": "%Plugins%\\Windows\\VolumeControl.dll"
+    },
+    {
+      "local": "Skins/Apollo/VolumeControl.xml",
+      "dest": "%Skin%\\Apollo\\VolumeControl.xml"
+    },
+    {
+      "local": "Skins/Backdrop/VolumeControl.xml",
+      "dest": "%Skin%\\Backdrop\\VolumeControl.xml"
+    },
+    {
+      "local": "Skins/Titan/VolumeControl.xml",
+      "dest": "%Skin%\\Titan\\VolumeControl.xml"
+    },
+    {
+      "local": "Skins/Generic/VolumeControl.xml",
+      "dest": "%Skin%\\[DEFAULT]\\VolumeControl.xml",
+      "type": "GenericSkinFile",
+      "param": "Apollo,Backdrop,Titan",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Generic/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\[DEFAULT]\\Media\\VolumeControl_panel.png",
+      "type": "GenericSkinFile",
+      "param": "Apollo,Backdrop,Titan",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Generic/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\[DEFAULT]\\Media\\VolumeControl_focus.png",
+      "type": "GenericSkinFile",
+      "param": "Apollo,Backdrop,Titan",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/VolumeControl.xml",
+      "dest": "%Skin%\\aMPed\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\aMPed\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\aMPed\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/VolumeControl.xml",
+      "dest": "%Skin%\\Ares\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\Ares\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\Ares\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/VolumeControl.xml",
+      "dest": "%Skin%\\Athena\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\Athena\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\Athena\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/VolumeControl.xml",
+      "dest": "%Skin%\\Avallanche\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\Avallanche\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\Avallanche\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/VolumeControl.xml",
+      "dest": "%Skin%\\Avalon\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\Avalon\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\Avalon\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/VolumeControl.xml",
+      "dest": "%Skin%\\Black & White 1080\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/VolumeControl.xml",
+      "dest": "%Skin%\\Black Glass\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\Black Glass\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\Black Glass\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/VolumeControl.xml",
+      "dest": "%Skin%\\CLR\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\CLR\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\CLR\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/VolumeControl.xml",
+      "dest": "%Skin%\\DefaultWideHD\\VolumeControl.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/VolumeControl.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/VolumeControl.xml",
+      "dest": "%Skin%\\Frames\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\Frames\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\Frames\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/VolumeControl.xml",
+      "dest": "%Skin%\\LCARS\\VolumeControl.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\LCARS\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\LCARS\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/VolumeControl.xml",
+      "dest": "%Skin%\\Maya\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\Maya\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\Maya\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/VolumeControl.xml",
+      "dest": "%Skin%\\MayaHD\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\MayaHD\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\MayaHD\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/VolumeControl.xml",
+      "dest": "%Skin%\\mustayaluca\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/VolumeControl.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\VolumeControl.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/VolumeControl.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\VolumeControl.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/VolumeControl.xml",
+      "dest": "%Skin%\\Reflex\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\Reflex\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\Reflex\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/VolumeControl.xml",
+      "dest": "%Skin%\\StreamedMP\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/VolumeControl.xml",
+      "dest": "%Skin%\\TITANIUS\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/VolumeControl.xml",
+      "dest": "%Skin%\\Xface\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\Xface\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\Xface\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/VolumeControl.xml",
+      "dest": "%Skin%\\XFactor\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\XFactor\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\XFactor\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/VolumeControl.xml",
+      "dest": "%Skin%\\Xtreme\\VolumeControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/VolumeControl_panel.png",
+      "dest": "%Skin%\\Xtreme\\Media\\VolumeControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/VolumeControl_focus.png",
+      "dest": "%Skin%\\Xtreme\\Media\\VolumeControl_focus.png",
+      "update": "NeverOverwrite"
+    }
+  ]
+}
