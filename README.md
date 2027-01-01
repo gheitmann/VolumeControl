@@ -1,5 +1,13 @@
 # VolumeControl for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/plugins/system-utilities/volume-control
+- Original author(s): Alexander Gola (Micropolis)
+- Licence: No licence information was published in the original extension listing; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Adjust the Windows master volume and mute state.
 
 ## Install
